@@ -1,5 +1,4 @@
-# Welcome to the LX-1-pi wiki!
-
+# Welcome to the LX-1 wiki!
 
 The documentation for the LX-1 project is hosted here.  This wiki encompasses both the Carbon Video Systems' Teensy and Raspberry Pi development repositories.  Installation procedures, dev environment setup, code styles, and other documentation are in this wiki.
 
