@@ -24,12 +24,12 @@ Otherwise: \
 
 # Dev Environment:
 ## Github:
-Setup and run according to the following reference:\
-https://projects.raspberrypi.org/en/projects/getting-started-with-git/\\
+Setup and run according to the following reference: \
+https://projects.raspberrypi.org/en/projects/getting-started-with-git/ \
 
 If there is no connection on the raspberry pi to the github server run the following in terminal:\
 `sudo ip route add default via 192.168.1.xxx`\
-// using the result from windows’ ipconfig : default gateway \\
+// using the result from windows’ ipconfig : default gateway \
 
 Github repository at https://github.com/carbon-video-systems/LX-1-pi
 
@@ -40,7 +40,7 @@ Currently using Rasbian’s built in Thonny IDE to run python scripts.
 VS Code on RP3 \
 
 To install: \
-`sudo -s`
+`sudo -s` \
 `. <( wget -O - https://code.headmelted.com/installers/apt.sh )` \
 
 OR: \
