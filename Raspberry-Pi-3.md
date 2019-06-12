@@ -5,12 +5,13 @@ Currently using:  Raspbian Stretch with desktop and recommended software
 Use Balena Etcher to flash the image to an SD card https://www.balena.io/etcher/
 
 ## Touchscreen settings:
-Open terminal and navigate to the boot folder (cd .. all the way, cd boot)
-sudo nano config.txt
+Open terminal and navigate to the boot folder (cd .. all the way, cd boot)\
+`sudo nano config.txt`
 
-In the file:  uncomment framebuffer and change values to width 800 and height 480
-Set hdmi_force_hotplug = 1
-Set hdmi_group = 2, hdmi_mode = 87
+In the file:\
+uncomment framebuffer and change values to width 800 and height 480\
+Set hdmi_force_hotplug = 1\
+Set hdmi_group = 2, hdmi_mode = 87\
 Add hdmi_cvt 800 480 60 6 0 0 0
 
 
