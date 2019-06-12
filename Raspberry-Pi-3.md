@@ -1,7 +1,7 @@
 # Setup
 ## Operating System install:
 Latest version of Rasbian OS from https://www.raspberrypi.org/downloads/raspbian/ \
-Currently using:  Raspbian Stretch with desktop and recommended software\\
+Currently using:  Raspbian Stretch with desktop and recommended software \
 Use Balena Etcher to flash the image to an SD card https://www.balena.io/etcher/
 
 ## Touchscreen settings:
@@ -18,8 +18,8 @@ Add hdmi_cvt 800 480 60 6 0 0 0
 ## ODrive:
 Currently not needed as the Teensy microcontrollers will communicate with the odrive. \
 Otherwise: \
-`sudo apt-get update`
-`pip3 install monotonic`
+`sudo apt-get update` \
+`pip3 install monotonic` \
 `pip3 install odrive `
 
 # Dev Environment:
@@ -45,9 +45,9 @@ To install: \
 
 OR: \
 `wget https://packagecloud.io/headmelted/codebuilds/gpgkey -O - | sudo apt-key add -` \
-`curl -L https://code.headmelted.com/installers/apt.sh | sudo bash ` \
+`curl -L https://code.headmelted.com/installers/apt.sh | sudo bash `\
 
-If the code editor does not work (black screen of nothing): \
+If the code editor does not work (black screen of nothing):\
 ` sudo apt-get install code-oss=1.29.0-1539702286` \
 `sudo apt-mark hold code-oss `
 
