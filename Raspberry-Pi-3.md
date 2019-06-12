@@ -1,6 +1,6 @@
 # Setup
 ## Operating System install:
-Latest version of Rasbian OS from https://www.raspberrypi.org/downloads/raspbian/\
+Latest version of Rasbian OS from https://www.raspberrypi.org/downloads/raspbian/ \
 Currently using:  Raspbian Stretch with desktop and recommended software\\
 Use Balena Etcher to flash the image to an SD card https://www.balena.io/etcher/
 
