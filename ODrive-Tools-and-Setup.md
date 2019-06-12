@@ -15,23 +15,23 @@ https://docs.odriverobotics.com/
 https://docs.odriverobotics.com/control
 
 ### Trajectory control:
-	Will be our main method of control.  Command can be sent to change the setpoint, the odrive will handle modulating the movement of the motor to smooth out the trajectory.
+Will be our main method of control.  Command can be sent to change the setpoint, the odrive will handle modulating the movement of the motor to smooth out the trajectory.
 
 ### Position control:
-	Simply moves to a setpoint as quickly as possible within the odrive’s PID parameters
+Simply moves to a setpoint as quickly as possible within the odrive’s PID parameters
 
 ### Circular position control:
-	The counter rolls over to 0 on every revolution, it will be hard (maybe even impossible) to know our position as the system is geared at a ratio.  0 count on the motor does not translate to 0 count on the moving head.
+The counter rolls over to 0 on every revolution, it will be hard (maybe even impossible) to know our position as the system is geared at a ratio.  0 count on the motor does not translate to 0 count on the moving head.
 
 Velocity control:
 	
 
 Current control:
-	OKHI
+OKHI
 
 ## ODrive Live Plotter:
 https://docs.odriverobotics.com/odrivetool.html#liveplotter
 
 Below are some useful commands for plotting ODrive position, velocity, etc.
 
-start_liveplotter(lambda: [odrv0.axis1.encoder.pos_estimate])
+	start_liveplotter(lambda: [odrv0.axis1.encoder.pos_estimate])
