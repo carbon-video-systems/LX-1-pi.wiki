@@ -1,8 +1,8 @@
-# My menu
+# Menu
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Raspberry Pi][rp]
+* [Teensy 3.6][teensy]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/carbon-video-systems/LX-1-pi/wiki/
+[rp]: https://github.com/carbon-video-systems/LX-1-pi/wiki/
+[teensy]: https://github.com/carbon-video-systems/LX-1-pi/wiki/
