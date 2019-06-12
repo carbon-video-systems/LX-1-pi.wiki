@@ -41,11 +41,11 @@ VS Code on RP3 \
 
 To install: \
 `sudo -s` \
-`. <( wget -O - https://code.headmelted.com/installers/apt.sh )` \
+`. <( wget -O - https://code.headmelted.com/installers/apt.sh )` 
 
 OR: \
 `wget https://packagecloud.io/headmelted/codebuilds/gpgkey -O - | sudo apt-key add -` \
-`curl -L https://code.headmelted.com/installers/apt.sh | sudo bash `\
+`curl -L https://code.headmelted.com/installers/apt.sh | sudo bash `
 
 If the code editor does not work (black screen of nothing):\
 ` sudo apt-get install code-oss=1.29.0-1539702286` \
