@@ -1,7 +1,7 @@
 # Setup
 ## Operating System install:
-Latest version of Rasbian OS from https://www.raspberrypi.org/downloads/raspbian/
-Currently using:  Raspbian Stretch with desktop and recommended software
+Latest version of Rasbian OS from https://www.raspberrypi.org/downloads/raspbian/\
+Currently using:  Raspbian Stretch with desktop and recommended software\\
 Use Balena Etcher to flash the image to an SD card https://www.balena.io/etcher/
 
 ## Touchscreen settings:
@@ -16,21 +16,21 @@ Add hdmi_cvt 800 480 60 6 0 0 0
 
 
 ## ODrive:
-Currently not needed as the Teensy microcontrollers will communicate with the odrive.
-Otherwise:
-sudo apt-get update
-pip3 install monotonic
-pip3 install odrive
+Currently not needed as the Teensy microcontrollers will communicate with the odrive.\\
+Otherwise:\
+`sudo apt-get update\
+pip3 install monotonic\
+pip3 install odrive `
 
-
+\
 # Dev Environment:
 ## Github:
-Setup and run according to the following reference:
-https://projects.raspberrypi.org/en/projects/getting-started-with-git/
+Setup and run according to the following reference:\
+https://projects.raspberrypi.org/en/projects/getting-started-with-git/\\
 
-If there is no connection on the raspberry pi to the github server run the following in terminal:
-`sudo ip route add default via 192.168.1.xxx`
-// using the result from windows’ ipconfig : default gateway
+If there is no connection on the raspberry pi to the github server run the following in terminal:\
+`sudo ip route add default via 192.168.1.xxx`\
+// using the result from windows’ ipconfig : default gateway\\
 
 Github repository at https://github.com/carbon-video-systems/LX-1-pi
 
@@ -38,18 +38,18 @@ Github repository at https://github.com/carbon-video-systems/LX-1-pi
 Currently using Rasbian’s built in Thonny IDE to run python scripts.
 
 ## Code editor:
-VS Code on RP3
+VS Code on RP3\
 
-To install:
-`sudo -s
-. <( wget -O - https://code.headmelted.com/installers/apt.sh )`
+To install:\
+`sudo -s\
+. <( wget -O - https://code.headmelted.com/installers/apt.sh )`\
 
-OR:
-`wget https://packagecloud.io/headmelted/codebuilds/gpgkey -O - | sudo apt-key add -
-curl -L https://code.headmelted.com/installers/apt.sh | sudo bash `
+OR:\
+`wget https://packagecloud.io/headmelted/codebuilds/gpgkey -O - | sudo apt-key add -\
+curl -L https://code.headmelted.com/installers/apt.sh | sudo bash `\
 
-If the code editor does not work (black screen of nothing):
-` sudo apt-get install code-oss=1.29.0-1539702286
+If the code editor does not work (black screen of nothing):\
+` sudo apt-get install code-oss=1.29.0-1539702286\
 sudo apt-mark hold code-oss `
 
 
