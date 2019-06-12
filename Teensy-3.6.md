@@ -5,7 +5,7 @@ Github repository at https://github.com/carbon-video-systems/LX-1-teensy
 
 Working branch is dev.
 
-# IDE:
+## IDE:
 Arduino 1.8.9 https://www.arduino.cc/en/Main/Software
 Teensyduino https://www.pjrc.com/teensy/td_download.html
 
