@@ -8,7 +8,7 @@ Use Balena Etcher to flash the image to an SD card https://www.balena.io/etcher/
 Open terminal and navigate to the boot folder (cd .. all the way, cd boot)\
 `sudo nano config.txt`
 
-In the file:\
+### In the file:
 uncomment framebuffer and change values to width 800 and height 480\
 Set hdmi_force_hotplug = 1\
 Set hdmi_group = 2, hdmi_mode = 87\
@@ -18,9 +18,9 @@ Add hdmi_cvt 800 480 60 6 0 0 0
 ## ODrive:
 Currently not needed as the Teensy microcontrollers will communicate with the odrive. \
 Otherwise: \
-`sudo apt-get update \
-pip3 install monotonic \
-pip3 install odrive ` \
+`sudo apt-get update`
+`pip3 install monotonic`
+`pip3 install odrive `
 
 # Dev Environment:
 ## Github:
@@ -40,15 +40,15 @@ Currently using Rasbian’s built in Thonny IDE to run python scripts.
 VS Code on RP3 \
 
 To install: \
-`sudo -s \
-. <( wget -O - https://code.headmelted.com/installers/apt.sh )` \
+`sudo -s`
+`. <( wget -O - https://code.headmelted.com/installers/apt.sh )` \
 
-OR:\
-`wget https://packagecloud.io/headmelted/codebuilds/gpgkey -O - | sudo apt-key add - \
-curl -L https://code.headmelted.com/installers/apt.sh | sudo bash ` \
+OR: \
+`wget https://packagecloud.io/headmelted/codebuilds/gpgkey -O - | sudo apt-key add -` \
+`curl -L https://code.headmelted.com/installers/apt.sh | sudo bash ` \
 
 If the code editor does not work (black screen of nothing): \
-` sudo apt-get install code-oss=1.29.0-1539702286 \
-sudo apt-mark hold code-oss `
+` sudo apt-get install code-oss=1.29.0-1539702286` \
+`sudo apt-mark hold code-oss `
 
 
