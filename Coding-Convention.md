@@ -4,7 +4,7 @@ C/C++ is used to develop our microcontroller system.  We are using a Teensy 3.6 
 We are using the Linux Kernel Coding Style written by Linus Torvalds with a couple of minor modifications for ease of microcontroller development.  The Linux Kernel Coding Style is linked below. \
  \
 https://www.kernel.org/doc/html/v4.10/process/coding-style.html \
- \
+
 ## Notable Departures from Linux Kernel Style
 ### Indentation
 4 spaces \
