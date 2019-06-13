@@ -5,7 +5,7 @@ We are using the Linux Kernel Coding Style written by Linus Torvalds with a coup
  \
 https://www.kernel.org/doc/html/v4.10/process/coding-style.html
 
-## Notable Departures from Linux Kernel Style
+### Notable Departures from Linux Kernel Style
 #### Indentation
 4 spaces \
 \
