@@ -28,7 +28,7 @@ Setup and run according to the following reference: \
 https://projects.raspberrypi.org/en/projects/getting-started-with-git/ \
 
 If there is no connection on the raspberry pi to the github server run the following in terminal:\
-`sudo ip route add default via 192.168.1.xxx`\
+`sudo ip route add default via 192.168.1.xxx`
 // using the result from windows’ ipconfig : default gateway \
 
 Github repository at https://github.com/carbon-video-systems/LX-1-pi
