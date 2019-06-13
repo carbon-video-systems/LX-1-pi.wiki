@@ -36,6 +36,16 @@ Github repository at https://github.com/carbon-video-systems/LX-1-pi \
 Navigate to the desired file path and run the following in terminal: \
 `git clone https://github.com/carbon-video-systems/LX-1-pi.git`
 
+### Using Git
+Open terminal:
+lx1
+
+If fatal: unable to access, no route to host:\
+`sudo ip route add default via 192.168.1.xxx` \
+where xxx is filled using the result from windows > cmd > ipconfig == default gateway. \
+And then continue with your push
+
+
 ## IDE:
 Currently using Rasbian’s built in Thonny IDE to run python scripts.
 
