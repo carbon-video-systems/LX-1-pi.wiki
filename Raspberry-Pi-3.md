@@ -2,6 +2,7 @@
 ### Operating System install:
 Latest version of Rasbian OS from https://www.raspberrypi.org/downloads/raspbian/ \
 Currently using:  Raspbian Stretch with desktop and recommended software \
+ \
 Use Balena Etcher to flash the image to an SD card https://www.balena.io/etcher/
 
 ### Touchscreen settings:
@@ -21,6 +22,16 @@ Otherwise: \
 `sudo apt-get update` \
 `pip3 install monotonic` \
 `pip3 install odrive `
+
+# Powering the Pi
+The Raspberry Pi is powered with a micro-USB cable.  If the Pi is powered but is turned off, the only way to turn on the Pi is to power cycle it. \
+ \
+### Shutdown
+Open terminal: \
+`sudo shutdown now`
+ \
+or to reboot: \
+`sudo reboot`
 
 # Dev Environment:
 ## Github:
