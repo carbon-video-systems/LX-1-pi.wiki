@@ -38,7 +38,7 @@ Navigate to the desired file path and run the following in terminal: \
 
 ### Using Git
 Open terminal:
-lx1
+`lx1`
 
 If fatal: unable to access, no route to host:\
 `sudo ip route add default via 192.168.1.xxx` \
