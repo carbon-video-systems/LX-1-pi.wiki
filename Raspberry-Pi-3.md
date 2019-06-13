@@ -28,8 +28,8 @@ The Raspberry Pi is powered with a micro-USB cable.  If the Pi is plugged in but
  \
 ### Shutdown Procedure
 Open terminal: \
-`sudo shutdown now`
-\
+`sudo shutdown now` \
+
 or to reboot: \
 `sudo reboot`
 
