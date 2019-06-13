@@ -24,7 +24,8 @@ Otherwise: \
 
 # Dev Environment:
 ## Github:
-Setup and run according to the following reference: \
+### Setup
+Follow the reference linked below. \
 https://projects.raspberrypi.org/en/projects/getting-started-with-git/ \
 
 If there is no connection on the raspberry pi to the github server run the following in terminal:\
@@ -32,12 +33,14 @@ If there is no connection on the raspberry pi to the github server run the follo
 // using the result from windows’ ipconfig : default gateway
 
 Github repository at https://github.com/carbon-video-systems/LX-1-pi
+Navigate to the desired file path and run the following in terminal:
+$ git clone https://github.com/carbon-video-systems/LX-1-pi.git
 
 ## IDE:
 Currently using Rasbian’s built in Thonny IDE to run python scripts.
 
 ## Code editor:
-VS Code on RP3\
+VS Code on RP3
 
 To install: \
 `sudo -s` \
