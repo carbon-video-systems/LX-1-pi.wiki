@@ -1,21 +1,21 @@
 # Setup
-## Operating System install:
+### Operating System install:
 Latest version of Rasbian OS from https://www.raspberrypi.org/downloads/raspbian/ \
 Currently using:  Raspbian Stretch with desktop and recommended software \
 Use Balena Etcher to flash the image to an SD card https://www.balena.io/etcher/
 
-## Touchscreen settings:
+### Touchscreen settings:
 Open terminal and navigate to the boot folder (cd .. all the way, cd boot)\
 `sudo nano config.txt`
 
-### In the file:
+#### In the file:
 uncomment framebuffer and change values to width 800 and height 480\
 Set hdmi_force_hotplug = 1\
 Set hdmi_group = 2, hdmi_mode = 87\
 Add hdmi_cvt 800 480 60 6 0 0 0
 
 
-## ODrive:
+### ODrive:
 Currently not needed as the Teensy microcontrollers will communicate with the odrive. \
 Otherwise: \
 `sudo apt-get update` \
