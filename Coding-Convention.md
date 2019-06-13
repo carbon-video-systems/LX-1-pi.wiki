@@ -7,8 +7,7 @@ https://www.kernel.org/doc/html/v4.10/process/coding-style.html
 
 ## Notable Differences or Departures from Linux Kernel Style
 ### Indentation
-4 spaces \
-\
+#### 4 spaces 
 We pay homage to Linus by utilizing the Linux Kernal Coding Style, but believe his excessive use of white space is wildin.  Windows and Macintosh are the platforms on which the majority of this code will be written, and their default indentation is 4 spaces.  Please configure your text editor to insert 4 spaces instead of a tab character.
 ### Microcontroller
 Remember that microcontrollers are resource-constrained and that we are running the code as a real time system.  
