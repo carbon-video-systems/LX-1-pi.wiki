@@ -33,7 +33,7 @@ If there is no connection on the raspberry pi to the github server run the follo
 // using the result from windows’ ipconfig : default gateway
 
 Github repository at https://github.com/carbon-video-systems/LX-1-pi \
-Navigate to the desired file path and run the following in terminal:
+Navigate to the desired file path and run the following in terminal: \
 `git clone https://github.com/carbon-video-systems/LX-1-pi.git`
 
 ## IDE:
