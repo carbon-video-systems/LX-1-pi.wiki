@@ -6,7 +6,7 @@ We are using the Linux Kernel Coding Style written by Linus Torvalds with a coup
 https://www.kernel.org/doc/html/v4.10/process/coding-style.html
 
 ## Notable Departures from Linux Kernel Style
-### Indentation
+#### Indentation
 4 spaces \
 \
 We pay homage to Linus by utilizing the Linux Kernal Coding Style, but believe his excessive use of white space is wildin.  Windows and Macintosh are the platforms on which the majority of this code will be written, and their default indentation is 4 spaces.  
