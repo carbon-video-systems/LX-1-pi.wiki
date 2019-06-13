@@ -24,7 +24,7 @@ Otherwise: \
 `pip3 install odrive `
 
 # Powering the Pi
-The Raspberry Pi is powered with a micro-USB cable.  If the Pi is plugged in but is turned off, the only way to turn on the Pi is to power cycle it. \
+The Raspberry Pi is powered with a micro-USB cable.  If the Pi is plugged in but is turned off, the only way to turn on the Pi is to power cycle it.
 
 ### Shutdown Procedure
 Open terminal: \
