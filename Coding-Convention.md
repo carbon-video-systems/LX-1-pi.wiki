@@ -15,4 +15,4 @@ Remember that microcontrollers are resource-constrained and that we are running 
 Open-source libraries and Arduino libraries help shorten development times.  All open-source code needs to be both tested thoroughly and properly documented with the appropriate license or credit given.
 
 # Python
-Python is used to develop our microcomputer system.  We are using a Raspberry Pi Model 3 B+ and using Python 3.
+Python is used to develop our microcomputer system.  We are using a Raspberry Pi Model 3 B+ and using Python 3.5.3.
