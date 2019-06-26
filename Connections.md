@@ -5,7 +5,7 @@ via ethernet cable
 UART connection. \
 115200 baud rate, 8 data bits, 1 stop bit, no parity. \
 USB via FTDI connector on the Pi. \
-UART serial connection on the Teensy. \
+UART serial connection on the Teensy.
 
 # Teensy - ODrive Connection
 UART connection. \
