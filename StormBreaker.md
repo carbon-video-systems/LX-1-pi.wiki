@@ -9,9 +9,11 @@ In order to cross-reference the received data or to check the data, the variable
 **Receiving data example:**\
 `received = serial.readline().strip()`
 \
+\
 **How not to check the received data:**\
 `if received == 0x99:`\
 `    do something`
+\
 \
 **How to check the received data:**\
 `check = pack('>B', 0x99)`\
