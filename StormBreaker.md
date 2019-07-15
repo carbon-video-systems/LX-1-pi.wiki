@@ -9,10 +9,10 @@ Receiving data example:\
 `received = serial.readline().strip()`
 \
 How not to check the received data:\
-`if received == 0x99:`
-`    do something`
+`if received == 0x99:<br>
+    do something`
 \
 How to check the received data:\
-`check = pack('>B', 0x99)`
-`if received == check:`
+`check = pack('>B', 0x99)`\
+`if received == check:`\
 `    do something`
