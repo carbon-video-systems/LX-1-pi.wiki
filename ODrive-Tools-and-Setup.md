@@ -6,7 +6,7 @@ I downloaded and used Anaconda to run the scripts but any python3 tool will work
 
 ### IF USING ASCII COMMANDS (i.e. interfacing over UART from a microcontroller)
 Update firmware on ODrive to the latest:
-
+https://docs.odriverobotics.com/odrivetool.html#device-firmware-update
 
 ### Familiarize yourself with the ODrive: 
 https://docs.odriverobotics.com/
