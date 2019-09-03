@@ -9,6 +9,7 @@
 * [Connections][connections]
 * [ODrive Setup][odrive setup]
 * [ODrive Parameters][odrive param]
+* [Quadrature Encoder][quadrature-enc]
 
 [home]: https://github.com/carbon-video-systems/LX-1-pi/wiki/
 [code]: https://github.com/carbon-video-systems/LX-1-pi/wiki/Coding-Convention
@@ -20,3 +21,4 @@
 [connections]: https://github.com/carbon-video-systems/LX-1-pi/wiki/Connections
 [odrive setup]: https://github.com/carbon-video-systems/LX-1-pi/wiki/ODrive-Tools-and-Setup
 [odrive param]: https://github.com/carbon-video-systems/LX-1-pi/wiki/ODrive-Tuning-and-Parameters
+[quadrature-enc]: https://github.com/carbon-video-systems/LX-1-pi/wiki/Magnetic-Incremental-Quadrature-Encoder
