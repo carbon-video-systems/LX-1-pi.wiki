@@ -5,7 +5,7 @@
 ## LSI LS7366R 32-bit Quadrature Counter
 ### Setup
 SPI connection:\
-MSB First, Mode 0.\
+MSB First, Mode 0.
 ### Usage
 You can read or write the chip registers, but not both in the same SPI transaction.  You must terminate SS before a new transaction.\
 \
