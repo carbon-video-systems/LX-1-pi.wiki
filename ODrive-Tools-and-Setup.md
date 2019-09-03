@@ -27,7 +27,6 @@ Velocity control:
 	
 
 Current control:
-OKHI
 
 ## ODrive Live Plotter:
 https://docs.odriverobotics.com/odrivetool.html#liveplotter
